@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:111827&height=180&section=header&text=Priyanshu%20Ghosh&fontSize=42&fontColor=ffffff&fontAlignY=45&desc=Full%20Stack%20Developer%20•%20CSE%20Student&descAlignY=65" />
+</p>
+
 # Priyanshu Ghosh
 
 **CSE Student | Full Stack Developer | Open Source Enthusiast**
@@ -32,13 +36,11 @@ I'm a Computer Science Engineering student dedicated to mastering full-stack web
 ## 🎯 Current Focus
 
 | Area | Details |
-|------|---------|
-| **Learning** | Advanced React patterns, System Design, Database Optimization |
-| **Building** | Full-stack MERN applications with focus on scalability |
-| **Exploring** | Microservices architecture, Docker containerization |
-| **Goals 2026** | Complete 2+ production-ready projects, Secure internship, Contribute to major open-source repos |
-
----
+|--------|---------|
+| Learning | React, TypeScript, Data Structures & Algorithms |
+| Building | Full Stack MERN Applications |
+| Exploring | REST APIs, Authentication & Backend Development |
+| Goals 2026 | Build Production-Ready Projects, Secure Internship, Improve Problem Solving |
 
 ## 💻 Tech Stack
 
@@ -62,8 +64,6 @@ I'm a Computer Science Engineering student dedicated to mastering full-stack web
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
 ---
 
@@ -81,38 +81,16 @@ I'm a Computer Science Engineering student dedicated to mastering full-stack web
 
 ---
 
-## 🚀 Featured Projects
 
-### Bubun Store
-**Full Stack E-Commerce Platform**
-- Built with React, Node.js, Express, and MongoDB
-- Features: Product catalog, shopping cart, user authentication, payment integration
-- Status: Production Ready
-- [View Repository](https://github.com/bypriyanshu31)
+## 🌱 Currently Learning
 
-### Portfolio Website
-**Personal Portfolio & Project Showcase**
-- Responsive design with React and Tailwind CSS
-- SEO optimized with modern best practices
-- [View Repository](https://github.com/bypriyanshu31)
+- 🚀 MERN Stack Development
+- 📚 Data Structures & Algorithms
+- ⚡ TypeScript
+- 🔧 Backend Development
+- 🏗️ System Design Fundamentals
 
-### Carbon Footprint Tracker
-**Environmental Impact Calculator**
-- Interactive data visualization and analytics
-- Built with React and Chart.js
-- [View Repository](https://github.com/bypriyanshu31)
 
----
-
-## 🏆 Achievements & Certifications
-
-- **Full Stack Development** - In Progress
-- **JavaScript Fundamentals** - Completed
-- **React.js Mastery** - Completed
-- **Data Structures & Algorithms** - Ongoing
-- **Problem Solving** - LeetCode: 100+ problems solved
-
----
 
 ## 🤝 Connect With Me
 
@@ -120,7 +98,7 @@ I'm a Computer Science Engineering student dedicated to mastering full-stack web
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/bypriyanshu31)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bypriyanshu31)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:priyanshu@example.com)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:24253011048@skf.edu.in)
 
 </div>
 
@@ -128,10 +106,12 @@ I'm a Computer Science Engineering student dedicated to mastering full-stack web
 
 <div align="center">
 
-**Open to collaborations, freelance projects, and internship opportunities**
-
-*"Code is poetry written for computers and read by humans." — Donald Knuth*
-
-**Last Updated:** 2024 | Made with ❤️
+**Open to learning, collaboration, and internship opportunities**
 
 </div>
+
+---
+<p align="center">
+  <i>"Code. Learn. Build. Repeat."</i>
+</p>
+
